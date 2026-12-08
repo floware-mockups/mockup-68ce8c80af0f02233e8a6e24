@@ -1,0 +1,281 @@
+{
+  "title": "Catalogo dei corsi di formazione interna",
+  "description": "Esplora i corsi, consulta le sessioni in programma e controlla le iscrizioni e i posti disponibili.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi disponibili con docente, date e capienza delle sessioni.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni in programma",
+          "value": "9"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Prossima data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Comunicazione chiara",
+          "Competenze trasversali",
+          "Lumo Riva",
+          "12/06/2026",
+          "6"
+        ],
+        [
+          "Strumenti per i dati",
+          "Competenze digitali",
+          "Vela Neri",
+          "13/06/2026",
+          "4"
+        ],
+        [
+          "Organizzare il lavoro",
+          "Competenze trasversali",
+          "Nubi Sera",
+          "15/06/2026",
+          "7"
+        ],
+        [
+          "Sicurezza degli archivi",
+          "Procedure interne",
+          "Lumo Riva",
+          "16/06/2026",
+          "3"
+        ],
+        [
+          "Scrittura amministrativa",
+          "Procedure interne",
+          "Vela Neri",
+          "18/06/2026",
+          "5"
+        ],
+        [
+          "Collaborazione digitale",
+          "Competenze digitali",
+          "Nubi Sera",
+          "19/06/2026",
+          "8"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "Servizi interni",
+          "Lumo Riva",
+          "22/06/2026",
+          "4"
+        ],
+        [
+          "Pianificazione dei progetti",
+          "Competenze trasversali",
+          "Vela Neri",
+          "24/06/2026",
+          "5"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Prossima data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "sessioni-in-programma",
+      "title": "Sessioni in programma",
+      "description": "Calendario delle sessioni con iscrizioni aperte e capienza aggiornata.",
+      "metrics": [
+        {
+          "label": "Sessioni aperte",
+          "value": "8"
+        },
+        {
+          "label": "Posti totali",
+          "value": "54"
+        },
+        {
+          "label": "Posti occupati",
+          "value": "12"
+        }
+      ],
+      "columns": [
+        "Sessione",
+        "Corso",
+        "Data",
+        "Docente",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "SE-201",
+          "Comunicazione chiara",
+          "12/06/2026",
+          "Lumo Riva",
+          "6"
+        ],
+        [
+          "SE-202",
+          "Strumenti per i dati",
+          "13/06/2026",
+          "Vela Neri",
+          "4"
+        ],
+        [
+          "SE-203",
+          "Organizzare il lavoro",
+          "15/06/2026",
+          "Nubi Sera",
+          "7"
+        ],
+        [
+          "SE-204",
+          "Sicurezza degli archivi",
+          "16/06/2026",
+          "Lumo Riva",
+          "3"
+        ],
+        [
+          "SE-205",
+          "Scrittura amministrativa",
+          "18/06/2026",
+          "Vela Neri",
+          "5"
+        ],
+        [
+          "SE-206",
+          "Collaborazione digitale",
+          "19/06/2026",
+          "Nubi Sera",
+          "8"
+        ],
+        [
+          "SE-207",
+          "Accoglienza allo sportello",
+          "22/06/2026",
+          "Lumo Riva",
+          "4"
+        ],
+        [
+          "SE-208",
+          "Pianificazione dei progetti",
+          "24/06/2026",
+          "Vela Neri",
+          "5"
+        ]
+      ],
+      "form": [
+        "Sessione",
+        "Corso",
+        "Data",
+        "Docente",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni ai corsi",
+      "description": "Elenco delle iscrizioni registrate, con sessione e stato di conferma.",
+      "metrics": [
+        {
+          "label": "Iscrizioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Confermate",
+          "value": "6"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice iscrizione",
+        "Corsista",
+        "Corso",
+        "Sessione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IS-301",
+          "Timo Lario",
+          "Comunicazione chiara",
+          "SE-201",
+          "Confermata"
+        ],
+        [
+          "IS-302",
+          "Rina Vela",
+          "Strumenti per i dati",
+          "SE-202",
+          "Confermata"
+        ],
+        [
+          "IS-303",
+          "Milo Nubi",
+          "Organizzare il lavoro",
+          "SE-203",
+          "In attesa"
+        ],
+        [
+          "IS-304",
+          "Sela Lumo",
+          "Sicurezza degli archivi",
+          "SE-204",
+          "Confermata"
+        ],
+        [
+          "IS-305",
+          "Neri Favo",
+          "Scrittura amministrativa",
+          "SE-205",
+          "Confermata"
+        ],
+        [
+          "IS-306",
+          "Lira Pino",
+          "Collaborazione digitale",
+          "SE-206",
+          "Confermata"
+        ],
+        [
+          "IS-307",
+          "Daro Sumi",
+          "Accoglienza allo sportello",
+          "SE-207",
+          "In attesa"
+        ],
+        [
+          "IS-308",
+          "Vena Tori",
+          "Pianificazione dei progetti",
+          "SE-208",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Codice iscrizione",
+        "Corsista",
+        "Corso",
+        "Sessione",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
